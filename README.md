@@ -222,7 +222,7 @@ python3 scripts/stage-action-satellite.py stage --out /absolute/empty/folder
 python3 scripts/stage-action-satellite.py verify /absolute/empty/folder
 ```
 
-The stage reads one commit, checks that the hashes pinned in `src/releases.mjs` equal the release manifest of their version, and writes `SOURCE.json` with the sha256 of every file. The workflow in [mirror/](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/e564dae4fcf2cc39668da0bb7f8076e9f7528f16/integrations/github-action/mirror/test.yml) becomes the repository's own test.
+The stage reads one commit, checks that the hashes pinned in `src/releases.mjs` equal the release manifest of their version, and writes `SOURCE.json` with the sha256 of every file. The workflow in [mirror/](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/c0a2997098f08de1d3048745f29ef3537074ec8b/integrations/github-action/mirror/test.yml) becomes the repository's own test.
 
 ## Licenses of what you install
 

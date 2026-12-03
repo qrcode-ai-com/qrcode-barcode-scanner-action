@@ -2,12 +2,12 @@
   "schema": "qrscan-action-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "e564dae4fcf2cc39668da0bb7f8076e9f7528f16"
+    "revision": "c0a2997098f08de1d3048745f29ef3537074ec8b"
   },
   "files": {
     ".github/workflows/test.yml": "2da70c4aef6846326915c25ae6821b226e62e99c3f0e1df9ad46172629c54743",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "89b3020bf8f252b89f4a43970d711f8cde06155ad846c73ff0da5d057cc539ea",
+    "README.md": "f7e63be250d9d8d67594689830e3cc252a59869a1c6faa86f29ed97aa038badb",
     "action.yml": "a885e6eeb911aedba1c45e8fc23f5ef667dae89d23482f3a5b41232306167c16",
     "package.json": "80b155babb3a7399bddf1294a124c70d4b5308afa8144a9a91d6f9b8de54ad41",
     "src/archive.mjs": "aab9557fbb4dcc75a6a3a100795984de33f99a00dabfb575fdbdd689a1cf3186",
