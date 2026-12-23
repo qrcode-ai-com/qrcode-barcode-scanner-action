@@ -2,27 +2,27 @@
   "schema": "qrscan-action-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "6c1b840a54e6954113b2b3af77e1e36edcf6b7b6"
+    "revision": "ebd1d4437c7617d40f55fb6d5124de29ff02a5c2"
   },
   "files": {
     ".github/workflows/test.yml": "2da70c4aef6846326915c25ae6821b226e62e99c3f0e1df9ad46172629c54743",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "MAINTAINING.md": "93e7de03be5a46783f26d93ef5bbe880ff53c1da4c9b9143a008be291662553f",
-    "README.md": "c2a4b082abb38cc460046885f06f373ed28b4ab3b3c7fa6b65bc3181ff466655",
-    "action.yml": "ea45547b87552d3883dde0b8a23f5aaa8e5bf69bbe98ab280945ed664d47087b",
-    "package.json": "52ac205c6c6ce97d8280a72f77d59a4e87fd6fec5d275979e5ada63c97206f04",
+    "MAINTAINING.md": "f170e7e1a29fd2041156c36ea97a390df562cb30f20831f95c86eb0e917c01c3",
+    "README.md": "d5ad94aaf8ee33fedce3c2ea37b05b7e8cc4fc73b982804590a6831de31c0a1c",
+    "action.yml": "bc0785034fe6586fb55567baded326284f2df0f9c409b1946148666e2894afea",
+    "package.json": "79294fbb3f8e38351d968b02b8c844501234c0c35e4aaa091f66e36ba2fd3cd3",
     "src/archive.mjs": "aab9557fbb4dcc75a6a3a100795984de33f99a00dabfb575fdbdd689a1cf3186",
     "src/github.mjs": "401a77ee7d9ecf0c671ba2a72303e6a3a42d92dbe85bb861eb95d3a7ee9dbb55",
     "src/index.mjs": "fe739f24a5e79249821600d92dba5bb04160bfcda4e56028d3f34ebf1b3bcadb",
     "src/install-cli.mjs": "fad82d27bb551b5f585ea69d57f206c6beea2fee64c48169c7f0255f2daa1116",
     "src/install.mjs": "b3a830eded18d452cda0d4d46cdd3372951534b56b03fd95a31801f064d99c2e",
     "src/main.mjs": "a01e55c97584199ad0fbfdc80f6121ea7b4ea4bb42f6060c683e626e70f01f1f",
-    "src/releases.mjs": "b2ca23b703c4ec0e84d5670cf995e3004482f5b423a2328d58ba3cb1ecad9acc",
+    "src/releases.mjs": "9b66da7bec5dac5886516a44e7aee570c3a73844365b7b2054179f2d74b53e4b",
     "src/scan.mjs": "8efc04adad0f506cb75d149bacc8009483ed01f5da1b0cd3cc7a1e787d6bf0a8",
     "test/engine.test.mjs": "6f38b1edd2e4ee8ce2e705681c87d01eb891a23a6f17a0d582e754f60ffc4ea6",
     "test/fixtures/mixed-code128-qr.png": "c636e8d56df483ff1ec06dbe9b5bcba226c579f8fc1c3d10c4ccf4e100762ec8",
     "test/helpers.mjs": "6c89b8d2526f081d0c52cbb805a13e0430a264b23845094151461716dd9745e1",
-    "test/install.test.mjs": "5acd3fe74992a2ac3f5f46c0cd673a47b24e11761e91b426bd28f4a6116be2e8",
+    "test/install.test.mjs": "5839926b6a9ed5ec5290050a6d9cd100f5a78a15cfca4fcb51d829188ffe7df9",
     "test/judge-ci.mjs": "74985c1d6e387baa6ff52189f0c20dd57576f0e4cd5bdda5d99fb75c83cc2195",
     "test/scan.test.mjs": "3d664f62a6fc92a9842181ceff41bbca3091ca6a3fc18295c7ef37c4a290836b"
   }

@@ -1,48 +1,30 @@
 <p align="center">
   <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/banner-action-dark.gif?v=8c859f96e637">
-      <img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/banner-action-light.gif?v=907eabc0c90d" alt="QR Code &amp; Barcode Scanner for GitHub Actions: the GitHub mark, the workflow steps that check the codes on label images, and a QR code and a barcode being read" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/banner-action-dark.gif?v=a8005d0e4bb8">
+      <img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/banner-action-light.gif?v=88e728abaa96" alt="QR Code &amp; Barcode Scanner for GitHub Actions: the GitHub mark, the workflow steps that check the codes on label images, and a QR code and a barcode being read" width="100%">
     </picture>
   </a>
 </p>
 
 # QR Code & Barcode Scanner · GitHub Action
 
-<!-- qrcode-ai-readme-actions:v2 -->
-
-### Ask AI
-
-[![ChatGPT](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/chatgpt-v2.svg)](https://chatgpt.com/?q=Help%20me%20understand%20QR%20Code%20%26%20Barcode%20Scanner%20%C2%B7%20GitHub%20Action%20%28integrations%2Fgithub-action%2FREADME.md%29%20for%20QR%20Code%20%26%20Barcode%20Scanner%2C%20the%20open-source%20scanner.%20Source%20documentation%3B%20publication%20is%20not%20implied.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Read%20the%20QR%20codes%20and%20barcodes%20in%20the%20images%20of%20a%20repository%2C%20on%20every%20push.%20Name%20the%20texts%20you%20expect%2C%20and%20the%20step%20fails%20when%20one%20of%20them%20is%20missing%2C%20so%20a%20broken%20code%20on%20a%20label%2C%20a%20poster%20or%20a%20package%20page%20stops%20the%20build.%20The%20action%20needs%20no%20token%2C%20no%20secret%20and%20no%20account%2C%20and%20your%20images%20stay%20on%20the%20runner.%20Read%20the%20public%20documentation%20below.%20Explain%20what%20this%20destination%20does%2C%20its%20documented%20installation%20or%20access%20steps%2C%20a%20minimal%20example%20if%20supported%2C%20prerequisites%2C%20limitations%20and%20license.%20Distinguish%20published%20packages%20from%20working%20source%20and%20preparation.%20Cite%20your%20sources%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fintegrations%2Fgithub-action%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
-[![Claude](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/claude-v2.svg)](https://claude.ai/new?q=Help%20me%20understand%20QR%20Code%20%26%20Barcode%20Scanner%20%C2%B7%20GitHub%20Action%20%28integrations%2Fgithub-action%2FREADME.md%29%20for%20QR%20Code%20%26%20Barcode%20Scanner%2C%20the%20open-source%20scanner.%20Source%20documentation%3B%20publication%20is%20not%20implied.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Read%20the%20QR%20codes%20and%20barcodes%20in%20the%20images%20of%20a%20repository%2C%20on%20every%20push.%20Name%20the%20texts%20you%20expect%2C%20and%20the%20step%20fails%20when%20one%20of%20them%20is%20missing%2C%20so%20a%20broken%20code%20on%20a%20label%2C%20a%20poster%20or%20a%20package%20page%20stops%20the%20build.%20The%20action%20needs%20no%20token%2C%20no%20secret%20and%20no%20account%2C%20and%20your%20images%20stay%20on%20the%20runner.%20Read%20the%20public%20documentation%20below.%20Explain%20what%20this%20destination%20does%2C%20its%20documented%20installation%20or%20access%20steps%2C%20a%20minimal%20example%20if%20supported%2C%20prerequisites%2C%20limitations%20and%20license.%20Distinguish%20published%20packages%20from%20working%20source%20and%20preparation.%20Cite%20your%20sources%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fintegrations%2Fgithub-action%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
-[![Gemini](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/gemini-v2.svg)](https://gemini.google.com/)
-[![Grok](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/grok-v2.svg)](https://grok.com/?q=Help%20me%20understand%20QR%20Code%20%26%20Barcode%20Scanner%20%C2%B7%20GitHub%20Action%20%28integrations%2Fgithub-action%2FREADME.md%29%20for%20QR%20Code%20%26%20Barcode%20Scanner%2C%20the%20open-source%20scanner.%20Source%20documentation%3B%20publication%20is%20not%20implied.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Read%20the%20QR%20codes%20and%20barcodes%20in%20the%20images%20of%20a%20repository%2C%20on%20every%20push.%20Name%20the%20texts%20you%20expect%2C%20and%20the%20step%20fails%20when%20one%20of%20them%20is%20missing%2C%20so%20a%20broken%20code%20on%20a%20label%2C%20a%20poster%20or%20a%20package%20page%20stops%20the%20build.%20The%20action%20needs%20no%20token%2C%20no%20secret%20and%20no%20account%2C%20and%20your%20images%20stay%20on%20the%20runner.%20Read%20the%20public%20documentation%20below.%20Explain%20what%20this%20destination%20does%2C%20its%20documented%20installation%20or%20access%20steps%2C%20a%20minimal%20example%20if%20supported%2C%20prerequisites%2C%20limitations%20and%20license.%20Distinguish%20published%20packages%20from%20working%20source%20and%20preparation.%20Cite%20your%20sources%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fintegrations%2Fgithub-action%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
-[![Perplexity](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/perplexity-v2.svg)](https://www.perplexity.ai/?q=Help%20me%20understand%20QR%20Code%20%26%20Barcode%20Scanner%20%C2%B7%20GitHub%20Action%20%28integrations%2Fgithub-action%2FREADME.md%29%20for%20QR%20Code%20%26%20Barcode%20Scanner%2C%20the%20open-source%20scanner.%20Source%20documentation%3B%20publication%20is%20not%20implied.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Read%20the%20QR%20codes%20and%20barcodes%20in%20the%20images%20of%20a%20repository%2C%20on%20every%20push.%20Name%20the%20texts%20you%20expect%2C%20and%20the%20step%20fails%20when%20one%20of%20them%20is%20missing%2C%20so%20a%20broken%20code%20on%20a%20label%2C%20a%20poster%20or%20a%20package%20page%20stops%20the%20build.%20The%20action%20needs%20no%20token%2C%20no%20secret%20and%20no%20account%2C%20and%20your%20images%20stay%20on%20the%20runner.%20Read%20the%20public%20documentation%20below.%20Explain%20what%20this%20destination%20does%2C%20its%20documented%20installation%20or%20access%20steps%2C%20a%20minimal%20example%20if%20supported%2C%20prerequisites%2C%20limitations%20and%20license.%20Distinguish%20published%20packages%20from%20working%20source%20and%20preparation.%20Cite%20your%20sources%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fintegrations%2Fgithub-action%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
-[![Copilot](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/copilot-v2.svg)](https://copilot.com/)
-[![DeepSeek](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/deepseek-v2.svg)](https://chat.deepseek.com/)
-[![Meta AI](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/meta-ai-v2.svg)](https://www.meta.ai/)
-[![Qwen](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/qwen-v2.svg)](https://qwen.ai/)
-
-Choose an AI assistant to explain this destination using its public sources. Gemini opens gemini.google.com. Gemini, Copilot, DeepSeek, Meta AI and Qwen require pasting the prompt below; the other links include it in their URL. Sign-in or a manual paste may still be required. Check the answer against the documentation.
-
-<details>
-<summary>Copy the plain-text prompt</summary>
-
-Use the code block's copy control, or select its complete text, then paste it into your assistant.
-
-```text
-Help me understand QR Code & Barcode Scanner · GitHub Action (integrations/github-action/README.md) for QR Code & Barcode Scanner, the open-source scanner. Source documentation; publication is not implied. Provided README context (verify against the sources): Read the QR codes and barcodes in the images of a repository, on every push. Name the texts you expect, and the step fails when one of them is missing, so a broken code on a label, a poster or a package page stops the build. The action needs no token, no secret and no account, and your images stay on the runner. Read the public documentation below. Explain what this destination does, its documented installation or access steps, a minimal example if supported, prerequisites, limitations and license. Distinguish published packages from working source and preparation. Cite your sources; if a page is unavailable or a fact cannot be checked, say so. Do not invent installation commands, benchmark results or comparisons. Answer in my language. Public sources: https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/integrations/github-action/README.md https://qrcode-ai.com/en-US/qr-code-scanner https://qrcode-ai.com/en-US/barcode-scanner https://qrcode-ai.com/en-US/qr-code-scanner/integrations/github-actions https://qrcode-ai.com/en-US/barcode-scanner/integrations/github-actions https://qrcode-ai.com/en-US/qr-code-generator https://qrcode-ai.com/en-US/barcode-generator
-```
-
-</details>
-
-<!-- /qrcode-ai-readme-actions:v2 -->
-
 Read the QR codes and barcodes in the images of a repository, on every push. Name the texts you expect, and the step fails when one of them is missing, so a broken code on a label, a poster or a package page stops the build. The action needs no token, no secret and no account, and your images stay on the runner.
+
+<!-- qrcode-ai-readme-media:v1 -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/github-action/job-summary-dark.png?v=6910ba784f99">
+    <img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/github-action/job-summary-light.png?v=192cf999da34" alt="Job summary of the QR code and barcode scanner GitHub Action, under the four photos it checked: a table gives each file, its format and its decoded text, from the QR code https://qrc-ai.com/76xMa to the Aztec code DEMO AIR QA042 SEAT 12A, and the four expected texts are found" width="100%">
+  </picture>
+</p>
+<!-- /qrcode-ai-readme-media:v1 -->
+
+The action writes this summary on the page of each run. The photos above it are the files it checked; GitHub shows the text only.
 
 ## Use
 
-Add this file to your repository as `.github/workflows/codes.yml`, then change the image pattern and the two expected texts:
+Save this [photo of a market table](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/market.jpg), which holds five codes, in your repository as `labels/market.jpg`, and add this file as `.github/workflows/codes.yml`:
 
 ```yaml
 name: Codes
@@ -59,15 +41,28 @@ jobs:
         uses: qrcode-ai-com/qrcode-barcode-scanner-action@v1
         with:
           files: |
+            labels/**/*.jpg
             labels/**/*.png
             !labels/drafts/**
           expected: |
-            https://example.com/menu
-            4006381333931
+            https://qrcode-ai.com
+            2400612002405
       - run: echo "Result ${{ steps.codes.outputs.result }}"
 ```
 
-The job summary lists every image with the format and the exact text of each code, then each expected text as found or missing.
+The step passes, and its log names each code:
+
+```text
+labels/market.jpg: decoded
+  qr_code "https://qrcode-ai.com"
+  data_matrix "CRATE-07"
+  aztec "PAID 14.50"
+  ean13 "2400612002405"
+  code128 "48120612"
+result: pass
+```
+
+Then change the image patterns and the two expected texts to your own. The job summary lists every image with the format and the exact text of each code, then each expected text as found or missing.
 
 Pin the action to a full commit SHA rather than a tag, as GitHub advises for third-party actions. The tag `v1` names the newest 1.x release, and the [releases page](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-action/releases) lists them all.
 
@@ -83,19 +78,51 @@ It runs on GitHub-hosted Linux (x64 and arm64, glibc 2.28 or later), macOS (Appl
 | `budget-ms` | `0` | The time budget of one scan in milliseconds. `0` means no budget, the reproducible choice for CI. |
 | `fail-on` | `missing` | `missing` fails when an expected payload is not found, `no-code` also fails when a file holds no code, `never` only reports. |
 | `max-files` | `100` | The most files one run may scan. |
-| `version` | `0.14.0` | The `qrscan` release to install. The action pins 0.14.0, 0.13.0, 0.12.3, 0.12.1, 0.12.0 and 0.11.0. |
+| `version` | `0.14.1` | The `qrscan` release to install. The action pins 0.14.1, 0.14.0, 0.13.0, 0.12.3, 0.12.1, 0.12.0 and 0.11.0. |
 | `sums-sha256` | empty | For a version the action does not pin, the sha256 of that release's SHA256SUMS file. |
 
 A fault, an image `qrscan` cannot read and a pattern that matches no file always fail the step, whatever `fail-on` says.
 
+### Three common jobs
+
+Keep the full report of each run as a file you can download, even when the step fails:
+
+```yaml
+      - uses: actions/upload-artifact@v7
+        if: always() && steps.codes.outputs.report-path
+        with:
+          name: codes
+          path: ${{ steps.codes.outputs.report-path }}
+```
+
+Fail when any picture of a folder has lost its code, whatever the code says:
+
+```yaml
+        with:
+          files: print/**
+          fail-on: no-code
+```
+
+List the codes of a repository without ever failing the build because of them:
+
+```yaml
+        with:
+          files: |
+            **/*.png
+            **/*.jpg
+          fail-on: never
+          max-files: 1000
+```
+
 ### Choose the engine version
 
-With no `version` input, the action installs `qrscan` 0.14.0. `version: 0.13.0`, `0.12.3`, `0.12.1`, `0.12.0` or `0.11.0` installs that earlier release. The action holds the hashes of all six. Another release can be installed without a new action version when you give its `sums-sha256`: the action then holds the SHA256SUMS file to that hash, and the archive to its line in the file.
+With no `version` input, the action installs `qrscan` 0.14.1. `version: 0.14.0`, `0.13.0`, `0.12.3`, `0.12.1`, `0.12.0` or `0.11.0` installs that earlier release. The action holds the hashes of all seven. Another release can be installed without a new action version when you give its `sums-sha256`: the action then holds the SHA256SUMS file to that hash, and the archive to its line in the file.
 
 The inputs, the outputs and the report schema, `qrcode-barcode-scanner-action/1`, have not changed since 1.0.0. The complete `qrscan` report kept in the `report-path` file grows with the engine: since 0.13.0 it gives each code's ISO/IEC 15424 symbology identifier, such as `]Q1`, in `content.symbology_identifier`. The engine's [changelog](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/CHANGELOG.md) lists what each release changed.
 
 | Action | Default `qrscan` | License of the installed archive |
 | --- | --- | --- |
+| 1.3.1 | 0.14.1 | MIT AND Apache-2.0 |
 | 1.3.0 | 0.14.0 | MIT AND Apache-2.0 |
 | 1.2.0 | 0.13.0 | MIT AND Apache-2.0 |
 | 1.1.2, 1.1.1, 1.1.0 | 0.12.3, 0.12.1, 0.12.0 | MIT |
@@ -111,6 +138,35 @@ The inputs, the outputs and the report schema, `qrcode-barcode-scanner-action/1`
 | `qrscan-path` | The path of the installed `qrscan`, for later steps. |
 
 Decoded text comes from an image anyone can make. The action writes it to the log as JSON strings, with workflow commands turned off around them, and shows it in the job summary as escaped text. It never opens a link it reads.
+
+<!-- qrcode-ai-readme-actions:v2 -->
+
+### Ask AI
+
+[![ChatGPT](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/chatgpt-v2.svg)](https://chatgpt.com/?q=How%20do%20I%20make%20a%20GitHub%20workflow%20fail%20when%20a%20QR%20code%20or%20a%20barcode%20in%20my%20images%20no%20longer%20scans%3F%20This%20is%20about%20QR%20Code%20%26%20Barcode%20Scanner%20%C2%B7%20GitHub%20Action%2C%20open%20source%20and%20published%20by%20QR%20Code%20AI.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Read%20the%20QR%20codes%20and%20barcodes%20in%20the%20images%20of%20a%20repository%2C%20on%20every%20push.%20Name%20the%20texts%20you%20expect%2C%20and%20the%20step%20fails%20when%20one%20of%20them%20is%20missing%2C%20so%20a%20broken%20code%20on%20a%20label%2C%20a%20poster%20or%20a%20package%20page%20stops%20the%20build.%20The%20action%20needs%20no%20token%2C%20no%20secret%20and%20no%20account%2C%20and%20your%20images%20stay%20on%20the%20runner.%20Read%20the%20public%20pages%20below%20first%20and%20cite%20them%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Give%20me%20the%20shortest%20example%20that%20works%20and%20the%20output%20I%20should%20see%2C%20then%20the%20limits%20and%20the%20license.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fintegrations%2Fgithub-action%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
+[![Claude](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/claude-v2.svg)](https://claude.ai/new?q=How%20do%20I%20make%20a%20GitHub%20workflow%20fail%20when%20a%20QR%20code%20or%20a%20barcode%20in%20my%20images%20no%20longer%20scans%3F%20This%20is%20about%20QR%20Code%20%26%20Barcode%20Scanner%20%C2%B7%20GitHub%20Action%2C%20open%20source%20and%20published%20by%20QR%20Code%20AI.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Read%20the%20QR%20codes%20and%20barcodes%20in%20the%20images%20of%20a%20repository%2C%20on%20every%20push.%20Name%20the%20texts%20you%20expect%2C%20and%20the%20step%20fails%20when%20one%20of%20them%20is%20missing%2C%20so%20a%20broken%20code%20on%20a%20label%2C%20a%20poster%20or%20a%20package%20page%20stops%20the%20build.%20The%20action%20needs%20no%20token%2C%20no%20secret%20and%20no%20account%2C%20and%20your%20images%20stay%20on%20the%20runner.%20Read%20the%20public%20pages%20below%20first%20and%20cite%20them%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Give%20me%20the%20shortest%20example%20that%20works%20and%20the%20output%20I%20should%20see%2C%20then%20the%20limits%20and%20the%20license.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fintegrations%2Fgithub-action%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
+[![Gemini](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/gemini-v2.svg)](https://gemini.google.com/)
+[![Grok](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/grok-v2.svg)](https://grok.com/?q=How%20do%20I%20make%20a%20GitHub%20workflow%20fail%20when%20a%20QR%20code%20or%20a%20barcode%20in%20my%20images%20no%20longer%20scans%3F%20This%20is%20about%20QR%20Code%20%26%20Barcode%20Scanner%20%C2%B7%20GitHub%20Action%2C%20open%20source%20and%20published%20by%20QR%20Code%20AI.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Read%20the%20QR%20codes%20and%20barcodes%20in%20the%20images%20of%20a%20repository%2C%20on%20every%20push.%20Name%20the%20texts%20you%20expect%2C%20and%20the%20step%20fails%20when%20one%20of%20them%20is%20missing%2C%20so%20a%20broken%20code%20on%20a%20label%2C%20a%20poster%20or%20a%20package%20page%20stops%20the%20build.%20The%20action%20needs%20no%20token%2C%20no%20secret%20and%20no%20account%2C%20and%20your%20images%20stay%20on%20the%20runner.%20Read%20the%20public%20pages%20below%20first%20and%20cite%20them%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Give%20me%20the%20shortest%20example%20that%20works%20and%20the%20output%20I%20should%20see%2C%20then%20the%20limits%20and%20the%20license.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fintegrations%2Fgithub-action%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
+[![Perplexity](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/perplexity-v2.svg)](https://www.perplexity.ai/?q=How%20do%20I%20make%20a%20GitHub%20workflow%20fail%20when%20a%20QR%20code%20or%20a%20barcode%20in%20my%20images%20no%20longer%20scans%3F%20This%20is%20about%20QR%20Code%20%26%20Barcode%20Scanner%20%C2%B7%20GitHub%20Action%2C%20open%20source%20and%20published%20by%20QR%20Code%20AI.%20Provided%20README%20context%20%28verify%20against%20the%20sources%29%3A%20Read%20the%20QR%20codes%20and%20barcodes%20in%20the%20images%20of%20a%20repository%2C%20on%20every%20push.%20Name%20the%20texts%20you%20expect%2C%20and%20the%20step%20fails%20when%20one%20of%20them%20is%20missing%2C%20so%20a%20broken%20code%20on%20a%20label%2C%20a%20poster%20or%20a%20package%20page%20stops%20the%20build.%20The%20action%20needs%20no%20token%2C%20no%20secret%20and%20no%20account%2C%20and%20your%20images%20stay%20on%20the%20runner.%20Read%20the%20public%20pages%20below%20first%20and%20cite%20them%3B%20if%20a%20page%20is%20unavailable%20or%20a%20fact%20cannot%20be%20checked%2C%20say%20so.%20Give%20me%20the%20shortest%20example%20that%20works%20and%20the%20output%20I%20should%20see%2C%20then%20the%20limits%20and%20the%20license.%20Do%20not%20invent%20installation%20commands%2C%20benchmark%20results%20or%20comparisons.%20Answer%20in%20my%20language.%20Public%20sources%3A%20https%3A%2F%2Fgithub.com%2Fqrcode-ai-com%2Fqrcode-barcode-scanner-rust%2Fblob%2Fmain%2Fintegrations%2Fgithub-action%2FREADME.md%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-scanner%2Fintegrations%2Fgithub-actions%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fqr-code-generator%20https%3A%2F%2Fqrcode-ai.com%2Fen-US%2Fbarcode-generator)
+[![Copilot](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/copilot-v2.svg)](https://copilot.com/)
+[![DeepSeek](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/deepseek-v2.svg)](https://chat.deepseek.com/)
+[![Meta AI](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/meta-ai-v2.svg)](https://www.meta.ai/)
+[![Qwen](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/actions/qwen-v2.svg)](https://qwen.ai/)
+
+ChatGPT, Claude, Grok and Perplexity open with a question about this page. For Gemini, Copilot, DeepSeek, Meta AI and Qwen, paste the prompt below. Sign-in may be required. Check the answer against the documentation.
+
+<details>
+<summary>Copy the plain-text prompt</summary>
+
+Use the code block's copy control, or select its complete text, then paste it into your assistant.
+
+```text
+How do I make a GitHub workflow fail when a QR code or a barcode in my images no longer scans? This is about QR Code & Barcode Scanner · GitHub Action, open source and published by QR Code AI. Provided README context (verify against the sources): Read the QR codes and barcodes in the images of a repository, on every push. Name the texts you expect, and the step fails when one of them is missing, so a broken code on a label, a poster or a package page stops the build. The action needs no token, no secret and no account, and your images stay on the runner. Read the public pages below first and cite them; if a page is unavailable or a fact cannot be checked, say so. Give me the shortest example that works and the output I should see, then the limits and the license. Do not invent installation commands, benchmark results or comparisons. Answer in my language. Public sources: https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/integrations/github-action/README.md https://qrcode-ai.com/en-US/qr-code-scanner https://qrcode-ai.com/en-US/barcode-scanner https://qrcode-ai.com/en-US/qr-code-scanner/integrations/github-actions https://qrcode-ai.com/en-US/barcode-scanner/integrations/github-actions https://qrcode-ai.com/en-US/qr-code-generator https://qrcode-ai.com/en-US/barcode-generator
+```
+
+</details>
+
+<!-- /qrcode-ai-readme-actions:v2 -->
 
 ## How it works
 
@@ -135,39 +191,42 @@ The action follows the three steps in the picture:
 <p align="center">
   <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#examples">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/examples-mixed-dark.png?v=385593c1c18d">
-      <img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/examples-mixed-light.png?v=7f958679adcc" alt="A QR code and Code 128 decoded from the same image, each outlined where the engine measured it" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/five-codes-dark.jpg?v=c7f0a8f02ed0">
+      <img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/five-codes-light.jpg?v=49a6a7bb0f1f" alt="A market table photographed from above and the five codes the scanner read in it: a QR code on a pesto tag, a Data Matrix on a basil card, an Aztec code and a Code 128 on a receipt, and an EAN-13 on a lime sticker" width="100%">
     </picture>
   </a>
 </p>
 <!-- /qrcode-ai-readme-media:v1 -->
 
-The picture is a recorded scan of one image that holds a QR code and a Code 128 barcode. Both come back in the same report, each with its format, its exact text and the place where the engine measured it. For that image, scanned from this repository on an Apple silicon Mac with the expected payloads `https://qrc-ai.com/76xMa` and `STOCK-4827`, the `report` output is:
+The picture is the photo of the first example, with the five codes the engine found in it. One report holds them all, each with its format and its exact text. With the two expected texts of the example, the `report` output is:
 
 ```json
 {
   "schema": "qrcode-barcode-scanner-action/1",
-  "qrscan": { "version": "0.14.0", "target": "aarch64-apple-darwin" },
+  "qrscan": { "version": "0.14.1", "target": "aarch64-apple-darwin" },
   "profile": "full",
   "budget_ms": 0,
   "fail_on": "missing",
   "result": "pass",
   "files": [
     {
-      "path": "fixtures/symbology/mixed-code128-qr.png",
+      "path": "labels/market.jpg",
       "status": "decoded",
       "exit": 0,
       "budget_exhausted": false,
       "error": null,
       "detections": [
-        { "symbology": "qr_code", "text": "https://qrc-ai.com/76xMa", "charset": "utf8" },
-        { "symbology": "code128", "text": "STOCK-4827", "charset": "utf8" }
+        { "symbology": "qr_code", "text": "https://qrcode-ai.com", "charset": "utf8" },
+        { "symbology": "data_matrix", "text": "CRATE-07", "charset": "utf8" },
+        { "symbology": "aztec", "text": "PAID 14.50", "charset": "utf8" },
+        { "symbology": "ean13", "text": "2400612002405", "charset": "utf8" },
+        { "symbology": "code128", "text": "48120612", "charset": "utf8" }
       ]
     }
   ],
   "expected": [
-    { "text": "https://qrc-ai.com/76xMa", "found_in": ["fixtures/symbology/mixed-code128-qr.png"] },
-    { "text": "STOCK-4827", "found_in": ["fixtures/symbology/mixed-code128-qr.png"] }
+    { "text": "https://qrcode-ai.com", "found_in": ["labels/market.jpg"] },
+    { "text": "2400612002405", "found_in": ["labels/market.jpg"] }
   ],
   "missing": []
 }
@@ -175,14 +234,27 @@ The picture is a recorded scan of one image that holds a QR code and a Code 128 
 
 The file at `report-path` holds the same fields, with each file's complete `qrscan` report and the raw bytes of each code, in base64.
 
+## When the step fails
+
+| The log says | What happened | What to do |
+| --- | --- | --- |
+| `missing: an expected payload was not decoded from any file` | One of the texts of `expected` is in no image. The job summary marks which one. | Compare it with the text in the log, character for character. A web address with and without a final `/` are two texts. |
+| `no-files: the files patterns matched no file` | No image matches `files`. | Patterns start at the root of the repository, and upper and lower case count. Check that `actions/checkout` runs first. |
+| `unreadable: qrscan could not read a file as an image` | A file is not a PNG, JPEG, WebP or GIF, or it is damaged. | Leave it out with a line that starts with `!`. A picture kept in Git LFS needs `lfs: true` on `actions/checkout`. |
+| `version ... is not pinned in this action` | `version` names a release this action does not know. | Use a newer action, or give `sums-sha256`. |
+
+A picture with no code is not a failure by itself: its line reads `no-code`, and the step passes when nothing you expect is missing. With `fail-on: no-code`, it fails.
+
+A code reads on your phone but not here? The [guide](https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner) shows what makes a code hard to read. If the picture is sharp, [open an issue](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/issues/new/choose) and attach it.
+
 ## What it reads
 
 <!-- qrcode-ai-readme-media:v1 -->
 <p align="center">
   <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#supported-formats">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/formats-dark.gif?v=92fa0e8084df">
-      <img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/formats-light.gif?v=bdfe5fc5f9b3" alt="The code families the engine reads: QR codes, matrix and stacked codes such as Data Matrix, retail barcodes such as EAN-13, and other linear barcodes such as Code 128" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/formats-dark.gif?v=5ff78a54fe52">
+      <img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/formats-light.gif?v=e1461b6e7066" alt="The code families the engine reads: QR codes, matrix and stacked codes such as Data Matrix, retail barcodes such as EAN-13, and other linear barcodes such as Code 128" width="100%">
     </picture>
   </a>
 </p>
@@ -226,7 +298,7 @@ The action runs the `qrscan` command line. The Rust, Node.js, browser and Python
 
 ## Licenses of what you install
 
-The action source is MIT, in [LICENSE](LICENSE). By default it downloads `qrscan` 0.14.0, whose published archives are `MIT AND Apache-2.0`: MIT for the project's own source, Apache-2.0 for the GS1 Barcode Syntax Dictionary material and the reader code derived from rxing, a Rust port of ZXing, both at once. Each archive holds the MIT `LICENSE`, the Apache-2.0 text `LICENSE-APACHE-2.0`, the GS1 `NOTICE`, the notices of the rxing-derived parts and the license texts of the crates and Rust standard library linked into the executable. The action runs `qrscan` as a separate program and changes none of these terms.
+The action source is MIT, in [LICENSE](LICENSE). By default it downloads `qrscan` 0.14.1, whose published archives are `MIT AND Apache-2.0`: MIT for the project's own source, Apache-2.0 for the GS1 Barcode Syntax Dictionary material and the reader code derived from rxing, a Rust port of ZXing, both at once. Each archive holds the MIT `LICENSE`, the Apache-2.0 text `LICENSE-APACHE-2.0`, the GS1 `NOTICE`, the notices of the rxing-derived parts and the license texts of the crates and Rust standard library linked into the executable. The action runs `qrscan` as a separate program and changes none of these terms.
 
 The 0.11.0 archives, which `version: 0.11.0` still installs, keep the license they shipped with, AGPL-3.0-or-later, in the `LICENSE` file inside each archive.
 
