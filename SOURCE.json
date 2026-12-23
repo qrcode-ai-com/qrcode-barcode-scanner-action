@@ -2,7 +2,7 @@
   "schema": "qrscan-action-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "ebd1d4437c7617d40f55fb6d5124de29ff02a5c2"
+    "revision": "512f6bd27aadf30a32eea1ec3e1f4d78ac7cc717"
   },
   "files": {
     ".github/workflows/test.yml": "2da70c4aef6846326915c25ae6821b226e62e99c3f0e1df9ad46172629c54743",
