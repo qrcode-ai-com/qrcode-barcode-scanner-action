@@ -2,27 +2,27 @@
   "schema": "qrscan-action-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "12469ca8da1935623631f0841ce4ad2788589b1b"
+    "revision": "772178e2e4ff4c44162c36f06a2679b06589d509"
   },
   "files": {
     ".github/workflows/test.yml": "2da70c4aef6846326915c25ae6821b226e62e99c3f0e1df9ad46172629c54743",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
     "MAINTAINING.md": "bcd17af775e1a530370fdd33f9dec1b892346b093e0b7b43d8183af7954c2368",
-    "README.md": "b450b2a7da89e61e26ff1347c52917ae9da0581b2ff835927e6e52eb25066f3c",
-    "action.yml": "f72c906ea2b35f25ae836266a4946297fb0a273b2e9282ff85fb22d16b48d7f7",
-    "package.json": "911daa25f2db76f2e2a189ed3e432738b45dbf53626cfd45ed1392af675db45a",
+    "README.md": "8e51fa9dd81a08dba370b1648dc848886254d36275d813bc3084d7cb422f6935",
+    "action.yml": "1551f6a3dd0c8dcc50d45e7c8b70e85804cd31b9947ab697240088cabae94e60",
+    "package.json": "2e6dd545bf1ae6bc7720a884fdac57fb4d67f976f91f8e60033bc9f25aee33bd",
     "src/archive.mjs": "aab9557fbb4dcc75a6a3a100795984de33f99a00dabfb575fdbdd689a1cf3186",
     "src/github.mjs": "401a77ee7d9ecf0c671ba2a72303e6a3a42d92dbe85bb861eb95d3a7ee9dbb55",
     "src/index.mjs": "fe739f24a5e79249821600d92dba5bb04160bfcda4e56028d3f34ebf1b3bcadb",
     "src/install-cli.mjs": "fad82d27bb551b5f585ea69d57f206c6beea2fee64c48169c7f0255f2daa1116",
     "src/install.mjs": "b3a830eded18d452cda0d4d46cdd3372951534b56b03fd95a31801f064d99c2e",
     "src/main.mjs": "a01e55c97584199ad0fbfdc80f6121ea7b4ea4bb42f6060c683e626e70f01f1f",
-    "src/releases.mjs": "dbeb9ef68215872dd8da8609a0046a1594c06806f7befb9f15b064a45c78952f",
+    "src/releases.mjs": "d877a2ceebe5bd8dca067213fe85cc6cd7187f8d34e104a4baf93336e30bffdd",
     "src/scan.mjs": "8efc04adad0f506cb75d149bacc8009483ed01f5da1b0cd3cc7a1e787d6bf0a8",
     "test/engine.test.mjs": "6f38b1edd2e4ee8ce2e705681c87d01eb891a23a6f17a0d582e754f60ffc4ea6",
     "test/fixtures/mixed-code128-qr.png": "c636e8d56df483ff1ec06dbe9b5bcba226c579f8fc1c3d10c4ccf4e100762ec8",
     "test/helpers.mjs": "6c89b8d2526f081d0c52cbb805a13e0430a264b23845094151461716dd9745e1",
-    "test/install.test.mjs": "130f1646223e3b04385b5866b9f16fa223021f0c81d236bf6b81fe3a1f7f883b",
+    "test/install.test.mjs": "ea497b46898ce2b913663e2cbaeaaf71aacc864ae0d46042b34b64c7cb9230b3",
     "test/judge-ci.mjs": "74985c1d6e387baa6ff52189f0c20dd57576f0e4cd5bdda5d99fb75c83cc2195",
     "test/scan.test.mjs": "3d664f62a6fc92a9842181ceff41bbca3091ca6a3fc18295c7ef37c4a290836b"
   }
